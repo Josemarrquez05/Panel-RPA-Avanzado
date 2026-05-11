@@ -1,420 +1,420 @@
 ﻿{
   "processName": "Panel de Administración General",
-  "lastUpdated": "14:01:03",
-  "lastDatabaseUpdate": "14:01:03",
+  "lastUpdated": "12:56:00",
+  "lastDatabaseUpdate": "12:56:00",
   "steps": [
     {
       "step_number": 1,
       "step_name": "Monitoreo de Servidores",
       "status": "En proceso",
       "description": "Ejecutando Monitoreo de Servidores...",
-      "updated_at": "14:01:03"
+      "updated_at": "12:56:00"
     },
     {
       "step_number": 2,
       "step_name": "Verificación de Robots",
       "status": "Sin comenzar",
       "description": "Revisando robots activos",
-      "updated_at": "14:01:03"
+      "updated_at": "12:56:00"
     },
     {
       "step_number": 3,
       "step_name": "Revisión de Logs",
       "status": "Sin comenzar",
       "description": "Analizando registros de errores",
-      "updated_at": "14:01:03"
+      "updated_at": "12:56:00"
     },
     {
       "step_number": 4,
       "step_name": "Backup de Base de Datos",
       "status": "Sin comenzar",
       "description": "Ejecutando copia de seguridad",
-      "updated_at": "14:01:03"
+      "updated_at": "12:56:00"
     },
     {
       "step_number": 5,
       "step_name": "Generar Reporte Diario",
       "status": "Sin comenzar",
       "description": "Creando informe ejecutivo",
-      "updated_at": "14:01:03"
+      "updated_at": "12:56:00"
     }
   ]
 }
 {
   "processName": "Panel de Administración General",
-  "lastUpdated": "14:01:03",
-  "lastDatabaseUpdate": "14:01:03",
+  "lastUpdated": "12:56:00",
+  "lastDatabaseUpdate": "12:56:00",
   "steps": [
     {
       "step_number": 1,
       "step_name": "Monitoreo de Servidores",
       "status": "En proceso",
       "description": "Ejecutando Monitoreo de Servidores...",
-      "updated_at": "14:01:03"
+      "updated_at": "12:56:00"
     },
     {
       "step_number": 2,
       "step_name": "Verificación de Robots",
       "status": "Sin comenzar",
       "description": "Revisando robots activos",
-      "updated_at": "14:01:03"
+      "updated_at": "12:56:00"
     },
     {
       "step_number": 3,
       "step_name": "Revisión de Logs",
       "status": "Sin comenzar",
       "description": "Analizando registros de errores",
-      "updated_at": "14:01:03"
+      "updated_at": "12:56:00"
     },
     {
       "step_number": 4,
       "step_name": "Backup de Base de Datos",
       "status": "Sin comenzar",
       "description": "Ejecutando copia de seguridad",
-      "updated_at": "14:01:03"
+      "updated_at": "12:56:00"
     },
     {
       "step_number": 5,
       "step_name": "Generar Reporte Diario",
       "status": "Sin comenzar",
       "description": "Creando informe ejecutivo",
-      "updated_at": "14:01:03"
+      "updated_at": "12:56:00"
     }
   ]
 }
 {
   "processName": "Panel de Administración General",
-  "lastUpdated": "14:01:06",
-  "lastDatabaseUpdate": "14:01:06",
+  "lastUpdated": "12:56:03",
+  "lastDatabaseUpdate": "12:56:03",
   "steps": [
     {
       "step_number": 1,
       "step_name": "Monitoreo de Servidores",
       "status": "Finalizado",
       "description": "Paso completado exitosamente",
-      "updated_at": "14:01:06"
+      "updated_at": "12:56:03"
     },
     {
       "step_number": 2,
       "step_name": "Verificación de Robots",
       "status": "En proceso",
       "description": "Ejecutando Verificación de Robots...",
-      "updated_at": "14:01:06"
+      "updated_at": "12:56:03"
     },
     {
       "step_number": 3,
       "step_name": "Revisión de Logs",
       "status": "Sin comenzar",
       "description": "Analizando registros de errores",
-      "updated_at": "14:01:03"
+      "updated_at": "12:56:00"
     },
     {
       "step_number": 4,
       "step_name": "Backup de Base de Datos",
       "status": "Sin comenzar",
       "description": "Ejecutando copia de seguridad",
-      "updated_at": "14:01:03"
+      "updated_at": "12:56:00"
     },
     {
       "step_number": 5,
       "step_name": "Generar Reporte Diario",
       "status": "Sin comenzar",
       "description": "Creando informe ejecutivo",
-      "updated_at": "14:01:03"
+      "updated_at": "12:56:00"
     }
   ]
 }
 {
   "processName": "Panel de Administración General",
-  "lastUpdated": "14:01:06",
-  "lastDatabaseUpdate": "14:01:06",
+  "lastUpdated": "12:56:03",
+  "lastDatabaseUpdate": "12:56:03",
   "steps": [
     {
       "step_number": 1,
       "step_name": "Monitoreo de Servidores",
       "status": "Finalizado",
       "description": "Paso completado exitosamente",
-      "updated_at": "14:01:06"
+      "updated_at": "12:56:03"
     },
     {
       "step_number": 2,
       "step_name": "Verificación de Robots",
       "status": "En proceso",
       "description": "Ejecutando Verificación de Robots...",
-      "updated_at": "14:01:06"
+      "updated_at": "12:56:03"
     },
     {
       "step_number": 3,
       "step_name": "Revisión de Logs",
       "status": "Sin comenzar",
       "description": "Analizando registros de errores",
-      "updated_at": "14:01:03"
+      "updated_at": "12:56:00"
     },
     {
       "step_number": 4,
       "step_name": "Backup de Base de Datos",
       "status": "Sin comenzar",
       "description": "Ejecutando copia de seguridad",
-      "updated_at": "14:01:03"
+      "updated_at": "12:56:00"
     },
     {
       "step_number": 5,
       "step_name": "Generar Reporte Diario",
       "status": "Sin comenzar",
       "description": "Creando informe ejecutivo",
-      "updated_at": "14:01:03"
+      "updated_at": "12:56:00"
     }
   ]
 }
 {
   "processName": "Panel de Administración General",
-  "lastUpdated": "14:01:09",
-  "lastDatabaseUpdate": "14:01:09",
+  "lastUpdated": "12:56:06",
+  "lastDatabaseUpdate": "12:56:06",
   "steps": [
     {
       "step_number": 1,
       "step_name": "Monitoreo de Servidores",
       "status": "Finalizado",
       "description": "Paso completado exitosamente",
-      "updated_at": "14:01:06"
+      "updated_at": "12:56:03"
     },
     {
       "step_number": 2,
       "step_name": "Verificación de Robots",
       "status": "Finalizado",
       "description": "Paso completado exitosamente",
-      "updated_at": "14:01:09"
+      "updated_at": "12:56:06"
     },
     {
       "step_number": 3,
       "step_name": "Revisión de Logs",
       "status": "En proceso",
       "description": "Ejecutando Revisión de Logs...",
-      "updated_at": "14:01:09"
+      "updated_at": "12:56:06"
     },
     {
       "step_number": 4,
       "step_name": "Backup de Base de Datos",
       "status": "Sin comenzar",
       "description": "Ejecutando copia de seguridad",
-      "updated_at": "14:01:03"
+      "updated_at": "12:56:00"
     },
     {
       "step_number": 5,
       "step_name": "Generar Reporte Diario",
       "status": "Sin comenzar",
       "description": "Creando informe ejecutivo",
-      "updated_at": "14:01:03"
+      "updated_at": "12:56:00"
     }
   ]
 }
 {
   "processName": "Panel de Administración General",
-  "lastUpdated": "14:01:09",
-  "lastDatabaseUpdate": "14:01:09",
+  "lastUpdated": "12:56:06",
+  "lastDatabaseUpdate": "12:56:06",
   "steps": [
     {
       "step_number": 1,
       "step_name": "Monitoreo de Servidores",
       "status": "Finalizado",
       "description": "Paso completado exitosamente",
-      "updated_at": "14:01:06"
+      "updated_at": "12:56:03"
     },
     {
       "step_number": 2,
       "step_name": "Verificación de Robots",
       "status": "Finalizado",
       "description": "Paso completado exitosamente",
-      "updated_at": "14:01:09"
+      "updated_at": "12:56:06"
     },
     {
       "step_number": 3,
       "step_name": "Revisión de Logs",
       "status": "En proceso",
       "description": "Ejecutando Revisión de Logs...",
-      "updated_at": "14:01:09"
+      "updated_at": "12:56:06"
     },
     {
       "step_number": 4,
       "step_name": "Backup de Base de Datos",
       "status": "Sin comenzar",
       "description": "Ejecutando copia de seguridad",
-      "updated_at": "14:01:03"
+      "updated_at": "12:56:00"
     },
     {
       "step_number": 5,
       "step_name": "Generar Reporte Diario",
       "status": "Sin comenzar",
       "description": "Creando informe ejecutivo",
-      "updated_at": "14:01:03"
+      "updated_at": "12:56:00"
     }
   ]
 }
 {
   "processName": "Panel de Administración General",
-  "lastUpdated": "14:01:12",
-  "lastDatabaseUpdate": "14:01:12",
+  "lastUpdated": "12:56:09",
+  "lastDatabaseUpdate": "12:56:09",
   "steps": [
     {
       "step_number": 1,
       "step_name": "Monitoreo de Servidores",
       "status": "Finalizado",
       "description": "Paso completado exitosamente",
-      "updated_at": "14:01:06"
+      "updated_at": "12:56:03"
     },
     {
       "step_number": 2,
       "step_name": "Verificación de Robots",
       "status": "Finalizado",
       "description": "Paso completado exitosamente",
-      "updated_at": "14:01:09"
+      "updated_at": "12:56:06"
     },
     {
       "step_number": 3,
       "step_name": "Revisión de Logs",
       "status": "Finalizado",
       "description": "Paso completado exitosamente",
-      "updated_at": "14:01:12"
+      "updated_at": "12:56:09"
     },
     {
       "step_number": 4,
       "step_name": "Backup de Base de Datos",
       "status": "En proceso",
       "description": "Ejecutando Backup de Base de Datos...",
-      "updated_at": "14:01:12"
+      "updated_at": "12:56:09"
     },
     {
       "step_number": 5,
       "step_name": "Generar Reporte Diario",
       "status": "Sin comenzar",
       "description": "Creando informe ejecutivo",
-      "updated_at": "14:01:03"
+      "updated_at": "12:56:00"
     }
   ]
 }
 {
   "processName": "Panel de Administración General",
-  "lastUpdated": "14:01:12",
-  "lastDatabaseUpdate": "14:01:12",
+  "lastUpdated": "12:56:09",
+  "lastDatabaseUpdate": "12:56:09",
   "steps": [
     {
       "step_number": 1,
       "step_name": "Monitoreo de Servidores",
       "status": "Finalizado",
       "description": "Paso completado exitosamente",
-      "updated_at": "14:01:06"
+      "updated_at": "12:56:03"
     },
     {
       "step_number": 2,
       "step_name": "Verificación de Robots",
       "status": "Finalizado",
       "description": "Paso completado exitosamente",
-      "updated_at": "14:01:09"
+      "updated_at": "12:56:06"
     },
     {
       "step_number": 3,
       "step_name": "Revisión de Logs",
       "status": "Finalizado",
       "description": "Paso completado exitosamente",
-      "updated_at": "14:01:12"
+      "updated_at": "12:56:09"
     },
     {
       "step_number": 4,
       "step_name": "Backup de Base de Datos",
       "status": "En proceso",
       "description": "Ejecutando Backup de Base de Datos...",
-      "updated_at": "14:01:12"
+      "updated_at": "12:56:09"
     },
     {
       "step_number": 5,
       "step_name": "Generar Reporte Diario",
       "status": "Sin comenzar",
       "description": "Creando informe ejecutivo",
-      "updated_at": "14:01:03"
+      "updated_at": "12:56:00"
     }
   ]
 }
 {
   "processName": "Panel de Administración General",
-  "lastUpdated": "14:01:15",
-  "lastDatabaseUpdate": "14:01:15",
+  "lastUpdated": "12:56:12",
+  "lastDatabaseUpdate": "12:56:12",
   "steps": [
     {
       "step_number": 1,
       "step_name": "Monitoreo de Servidores",
       "status": "Finalizado",
       "description": "Paso completado exitosamente",
-      "updated_at": "14:01:06"
+      "updated_at": "12:56:03"
     },
     {
       "step_number": 2,
       "step_name": "Verificación de Robots",
       "status": "Finalizado",
       "description": "Paso completado exitosamente",
-      "updated_at": "14:01:09"
+      "updated_at": "12:56:06"
     },
     {
       "step_number": 3,
       "step_name": "Revisión de Logs",
       "status": "Finalizado",
       "description": "Paso completado exitosamente",
-      "updated_at": "14:01:12"
+      "updated_at": "12:56:09"
     },
     {
       "step_number": 4,
       "step_name": "Backup de Base de Datos",
       "status": "Finalizado",
       "description": "Paso completado exitosamente",
-      "updated_at": "14:01:15"
+      "updated_at": "12:56:12"
     },
     {
       "step_number": 5,
       "step_name": "Generar Reporte Diario",
       "status": "En proceso",
       "description": "Ejecutando Generar Reporte Diario...",
-      "updated_at": "14:01:15"
+      "updated_at": "12:56:12"
     }
   ]
 }
 {
   "processName": "Panel de Administración General",
-  "lastUpdated": "14:01:15",
-  "lastDatabaseUpdate": "14:01:15",
+  "lastUpdated": "12:56:12",
+  "lastDatabaseUpdate": "12:56:12",
   "steps": [
     {
       "step_number": 1,
       "step_name": "Monitoreo de Servidores",
       "status": "Finalizado",
       "description": "Paso completado exitosamente",
-      "updated_at": "14:01:06"
+      "updated_at": "12:56:03"
     },
     {
       "step_number": 2,
       "step_name": "Verificación de Robots",
       "status": "Finalizado",
       "description": "Paso completado exitosamente",
-      "updated_at": "14:01:09"
+      "updated_at": "12:56:06"
     },
     {
       "step_number": 3,
       "step_name": "Revisión de Logs",
       "status": "Finalizado",
       "description": "Paso completado exitosamente",
-      "updated_at": "14:01:12"
+      "updated_at": "12:56:09"
     },
     {
       "step_number": 4,
       "step_name": "Backup de Base de Datos",
       "status": "Finalizado",
       "description": "Paso completado exitosamente",
-      "updated_at": "14:01:15"
+      "updated_at": "12:56:12"
     },
     {
       "step_number": 5,
       "step_name": "Generar Reporte Diario",
       "status": "En proceso",
       "description": "Ejecutando Generar Reporte Diario...",
-      "updated_at": "14:01:15"
+      "updated_at": "12:56:12"
     }
   ]
 }

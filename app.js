@@ -47,10 +47,10 @@ function showDashboard() {
 }
 
 // ============================================
-// MANEJO DE LOGIN
+// MANEJO DE LOGIN CON SHA-256
 // ============================================
 
-document.getElementById('login-form').addEventListener('submit', function(e) {
+document.getElementById('login-form').addEventListener('submit', async function(e) {
     e.preventDefault();
     
     const user = document.getElementById('user-select').value;
@@ -62,17 +62,21 @@ document.getElementById('login-form').addEventListener('submit', function(e) {
         return;
     }
     
-    const storedPass = AUTH.users[user];
-    if (storedPass && atob(storedPass) === password) {
-        localStorage.setItem('rpa_user', user);
-        errorDiv.classList.add('hidden');
-        showDashboard();
-        buildPanels(AUTH.robots[user]);
-        loadAllData();
-        startAutoUpdate();
-    } else {
-        showLoginError('Usuario o contraseña incorrectos');
+    const storedHash = AUTH.users[user];
+    if (storedHash) {
+        const inputHash = await hashPassword(password);
+        if (inputHash === storedHash) {
+            localStorage.setItem('rpa_user', user);
+            errorDiv.classList.add('hidden');
+            showDashboard();
+            buildPanels(AUTH.robots[user]);
+            loadAllData();
+            startAutoUpdate();
+            return;
+        }
     }
+    
+    showLoginError('Usuario o contraseña incorrectos');
 });
 
 function showLoginError(message) {

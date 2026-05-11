@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel RPA Avanzado v2.0</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- PANTALLA DE LOGIN -->
+    <main id="login-screen" class="login-layout">
+        <section class="login-card">
+            <p class="kicker">Panel RPA Avanzado v2.0</p>
+            <h1>Robot Dashboard</h1>
+            <p class="login-copy">
+                Sistema de monitoreo en tiempo real para procesos RPA.
+                Ingresa con tus credenciales para ver el estado de tus robots.
+            </p>
+            <div class="login-actions">
+                <form id="login-form" class="login-form">
+                    <select id="user-select" required>
+                        <option value="">Seleccionar usuario...</option>
+                        <option value="user1">Usuario 1</option>
+                        <option value="user2">Usuario 2</option>
+                        <option value="user3">Supervisor</option>
+                        <option value="admin">Administrador</option>
+                    </select>
+                    <input type="password" id="password-input" placeholder="Contraseña" required>
+                    <div id="login-error" class="login-error hidden"></div>
+                    <button type="submit" class="login-button">Iniciar sesión</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- PANEL PRINCIPAL -->
+    <main id="dashboard-screen" class="layout hidden">
+        <section class="topbar">
+            <div class="title-block">
+                <div class="live-line">
+                    <span class="live-dot"></span>
+                    <p class="kicker">Seguimiento de interacción RPA</p>
+                </div>
+                <div class="logout-container">
+                    <button id="logout-button" class="logout-button">Cerrar sesión</button>
+                </div>
+                <h1 id="process-name">Cargando proceso...</h1>
+                <p class="subtitle">
+                    Panel de monitoreo en tiempo real con actualización automática.
+                    Los datos se cargan desde archivos JSON generados por UiPath.
+                </p>
+            </div>
+        </section>
+
+        <!-- TARJETAS DE RESUMEN -->
+        <section class="overview-row">
+            <article class="overview-card">
+                <span class="overview-label">Total de pasos</span>
+                <strong class="overview-value" id="total-steps">0</strong>
+                <small class="overview-note">Visualizados desde JSON</small>
+            </article>
+            <article class="overview-card">
+                <span class="overview-label">Última lectura</span>
+                <strong class="overview-mini" id="last-updated">--:--:--</strong>
+                <small class="overview-note">Refresco automático cada 2s</small>
+            </article>
+            <article class="overview-card">
+                <span class="overview-label">Última actualización</span>
+                <strong class="overview-mini" id="last-db-updated">--:--:--</strong>
+                <small class="overview-note">Marca del robot</small>
+            </article>
+        </section>
+
+        <section class="notice-card hidden" id="db-notice">
+            <strong id="notice-title">Estado</strong>
+            <span id="notice-message"></span>
+        </section>
+
+        <section class="toolbar">
+            <div class="search-box">
+                <label for="search-input">Buscar paso</label>
+                <input id="search-input" type="text" placeholder="Ej. validación, aprobación, error">
+            </div>
+            <div class="filter-box">
+                <label for="status-filter">Filtrar por estado</label>
+                <select id="status-filter">
+                    <option value="Todos">Todos</option>
+                    <option value="Finalizado">Finalizado</option>
+                    <option value="En proceso">En proceso</option>
+                    <option value="Con error">Con error</option>
+                    <option value="Sin comenzar">Sin comenzar</option>
+                </select>
+            </div>
+            <div class="toolbar-actions">
+                <button id="refresh-button" type="button">Actualizar ahora</button>
+            </div>
+        </section>
+
+        <!-- CONTENEDOR DINÁMICO DE PANELES -->
+        <section id="panels-container" class="panels-container">
+        </section>
+    </main>
+
+    <script src="auth.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

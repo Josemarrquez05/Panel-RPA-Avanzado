@@ -1,0 +1,588 @@
+﻿{
+  "processName": "Proceso de Conciliación Bancaria",
+  "lastUpdated": "14:01:44",
+  "lastDatabaseUpdate": "14:01:44",
+  "steps": [
+    {
+      "step_number": 1,
+      "step_name": "Conectar al Portal Bancario",
+      "status": "En proceso",
+      "description": "Ejecutando Conectar al Portal Bancario...",
+      "updated_at": "14:01:44"
+    },
+    {
+      "step_number": 2,
+      "step_name": "Descargar Extractos",
+      "status": "Sin comenzar",
+      "description": "Descargando archivos PDF del día",
+      "updated_at": "14:01:44"
+    },
+    {
+      "step_number": 3,
+      "step_name": "Leer PDF",
+      "status": "Sin comenzar",
+      "description": "Extrayendo datos de los extractos",
+      "updated_at": "14:01:44"
+    },
+    {
+      "step_number": 4,
+      "step_name": "Conciliar Movimientos",
+      "status": "Sin comenzar",
+      "description": "Comparando con sistema contable",
+      "updated_at": "14:01:44"
+    },
+    {
+      "step_number": 5,
+      "step_name": "Generar Reporte",
+      "status": "Sin comenzar",
+      "description": "Creando informe de conciliación",
+      "updated_at": "14:01:44"
+    },
+    {
+      "step_number": 6,
+      "step_name": "Enviar por Email",
+      "status": "Sin comenzar",
+      "description": "Enviando reporte a gerencia",
+      "updated_at": "14:01:44"
+    }
+  ]
+}
+{
+  "processName": "Proceso de Conciliación Bancaria",
+  "lastUpdated": "14:01:44",
+  "lastDatabaseUpdate": "14:01:44",
+  "steps": [
+    {
+      "step_number": 1,
+      "step_name": "Conectar al Portal Bancario",
+      "status": "En proceso",
+      "description": "Ejecutando Conectar al Portal Bancario...",
+      "updated_at": "14:01:44"
+    },
+    {
+      "step_number": 2,
+      "step_name": "Descargar Extractos",
+      "status": "Sin comenzar",
+      "description": "Descargando archivos PDF del día",
+      "updated_at": "14:01:44"
+    },
+    {
+      "step_number": 3,
+      "step_name": "Leer PDF",
+      "status": "Sin comenzar",
+      "description": "Extrayendo datos de los extractos",
+      "updated_at": "14:01:44"
+    },
+    {
+      "step_number": 4,
+      "step_name": "Conciliar Movimientos",
+      "status": "Sin comenzar",
+      "description": "Comparando con sistema contable",
+      "updated_at": "14:01:44"
+    },
+    {
+      "step_number": 5,
+      "step_name": "Generar Reporte",
+      "status": "Sin comenzar",
+      "description": "Creando informe de conciliación",
+      "updated_at": "14:01:44"
+    },
+    {
+      "step_number": 6,
+      "step_name": "Enviar por Email",
+      "status": "Sin comenzar",
+      "description": "Enviando reporte a gerencia",
+      "updated_at": "14:01:44"
+    }
+  ]
+}
+{
+  "processName": "Proceso de Conciliación Bancaria",
+  "lastUpdated": "14:01:47",
+  "lastDatabaseUpdate": "14:01:47",
+  "steps": [
+    {
+      "step_number": 1,
+      "step_name": "Conectar al Portal Bancario",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "14:01:47"
+    },
+    {
+      "step_number": 2,
+      "step_name": "Descargar Extractos",
+      "status": "En proceso",
+      "description": "Ejecutando Descargar Extractos...",
+      "updated_at": "14:01:47"
+    },
+    {
+      "step_number": 3,
+      "step_name": "Leer PDF",
+      "status": "Sin comenzar",
+      "description": "Extrayendo datos de los extractos",
+      "updated_at": "14:01:44"
+    },
+    {
+      "step_number": 4,
+      "step_name": "Conciliar Movimientos",
+      "status": "Sin comenzar",
+      "description": "Comparando con sistema contable",
+      "updated_at": "14:01:44"
+    },
+    {
+      "step_number": 5,
+      "step_name": "Generar Reporte",
+      "status": "Sin comenzar",
+      "description": "Creando informe de conciliación",
+      "updated_at": "14:01:44"
+    },
+    {
+      "step_number": 6,
+      "step_name": "Enviar por Email",
+      "status": "Sin comenzar",
+      "description": "Enviando reporte a gerencia",
+      "updated_at": "14:01:44"
+    }
+  ]
+}
+{
+  "processName": "Proceso de Conciliación Bancaria",
+  "lastUpdated": "14:01:47",
+  "lastDatabaseUpdate": "14:01:47",
+  "steps": [
+    {
+      "step_number": 1,
+      "step_name": "Conectar al Portal Bancario",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "14:01:47"
+    },
+    {
+      "step_number": 2,
+      "step_name": "Descargar Extractos",
+      "status": "En proceso",
+      "description": "Ejecutando Descargar Extractos...",
+      "updated_at": "14:01:47"
+    },
+    {
+      "step_number": 3,
+      "step_name": "Leer PDF",
+      "status": "Sin comenzar",
+      "description": "Extrayendo datos de los extractos",
+      "updated_at": "14:01:44"
+    },
+    {
+      "step_number": 4,
+      "step_name": "Conciliar Movimientos",
+      "status": "Sin comenzar",
+      "description": "Comparando con sistema contable",
+      "updated_at": "14:01:44"
+    },
+    {
+      "step_number": 5,
+      "step_name": "Generar Reporte",
+      "status": "Sin comenzar",
+      "description": "Creando informe de conciliación",
+      "updated_at": "14:01:44"
+    },
+    {
+      "step_number": 6,
+      "step_name": "Enviar por Email",
+      "status": "Sin comenzar",
+      "description": "Enviando reporte a gerencia",
+      "updated_at": "14:01:44"
+    }
+  ]
+}
+{
+  "processName": "Proceso de Conciliación Bancaria",
+  "lastUpdated": "14:01:50",
+  "lastDatabaseUpdate": "14:01:50",
+  "steps": [
+    {
+      "step_number": 1,
+      "step_name": "Conectar al Portal Bancario",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "14:01:47"
+    },
+    {
+      "step_number": 2,
+      "step_name": "Descargar Extractos",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "14:01:50"
+    },
+    {
+      "step_number": 3,
+      "step_name": "Leer PDF",
+      "status": "En proceso",
+      "description": "Ejecutando Leer PDF...",
+      "updated_at": "14:01:50"
+    },
+    {
+      "step_number": 4,
+      "step_name": "Conciliar Movimientos",
+      "status": "Sin comenzar",
+      "description": "Comparando con sistema contable",
+      "updated_at": "14:01:44"
+    },
+    {
+      "step_number": 5,
+      "step_name": "Generar Reporte",
+      "status": "Sin comenzar",
+      "description": "Creando informe de conciliación",
+      "updated_at": "14:01:44"
+    },
+    {
+      "step_number": 6,
+      "step_name": "Enviar por Email",
+      "status": "Sin comenzar",
+      "description": "Enviando reporte a gerencia",
+      "updated_at": "14:01:44"
+    }
+  ]
+}
+{
+  "processName": "Proceso de Conciliación Bancaria",
+  "lastUpdated": "14:01:50",
+  "lastDatabaseUpdate": "14:01:50",
+  "steps": [
+    {
+      "step_number": 1,
+      "step_name": "Conectar al Portal Bancario",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "14:01:47"
+    },
+    {
+      "step_number": 2,
+      "step_name": "Descargar Extractos",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "14:01:50"
+    },
+    {
+      "step_number": 3,
+      "step_name": "Leer PDF",
+      "status": "En proceso",
+      "description": "Ejecutando Leer PDF...",
+      "updated_at": "14:01:50"
+    },
+    {
+      "step_number": 4,
+      "step_name": "Conciliar Movimientos",
+      "status": "Sin comenzar",
+      "description": "Comparando con sistema contable",
+      "updated_at": "14:01:44"
+    },
+    {
+      "step_number": 5,
+      "step_name": "Generar Reporte",
+      "status": "Sin comenzar",
+      "description": "Creando informe de conciliación",
+      "updated_at": "14:01:44"
+    },
+    {
+      "step_number": 6,
+      "step_name": "Enviar por Email",
+      "status": "Sin comenzar",
+      "description": "Enviando reporte a gerencia",
+      "updated_at": "14:01:44"
+    }
+  ]
+}
+{
+  "processName": "Proceso de Conciliación Bancaria",
+  "lastUpdated": "14:01:53",
+  "lastDatabaseUpdate": "14:01:53",
+  "steps": [
+    {
+      "step_number": 1,
+      "step_name": "Conectar al Portal Bancario",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "14:01:47"
+    },
+    {
+      "step_number": 2,
+      "step_name": "Descargar Extractos",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "14:01:50"
+    },
+    {
+      "step_number": 3,
+      "step_name": "Leer PDF",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "14:01:53"
+    },
+    {
+      "step_number": 4,
+      "step_name": "Conciliar Movimientos",
+      "status": "En proceso",
+      "description": "Ejecutando Conciliar Movimientos...",
+      "updated_at": "14:01:53"
+    },
+    {
+      "step_number": 5,
+      "step_name": "Generar Reporte",
+      "status": "Sin comenzar",
+      "description": "Creando informe de conciliación",
+      "updated_at": "14:01:44"
+    },
+    {
+      "step_number": 6,
+      "step_name": "Enviar por Email",
+      "status": "Sin comenzar",
+      "description": "Enviando reporte a gerencia",
+      "updated_at": "14:01:44"
+    }
+  ]
+}
+{
+  "processName": "Proceso de Conciliación Bancaria",
+  "lastUpdated": "14:01:53",
+  "lastDatabaseUpdate": "14:01:53",
+  "steps": [
+    {
+      "step_number": 1,
+      "step_name": "Conectar al Portal Bancario",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "14:01:47"
+    },
+    {
+      "step_number": 2,
+      "step_name": "Descargar Extractos",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "14:01:50"
+    },
+    {
+      "step_number": 3,
+      "step_name": "Leer PDF",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "14:01:53"
+    },
+    {
+      "step_number": 4,
+      "step_name": "Conciliar Movimientos",
+      "status": "En proceso",
+      "description": "Ejecutando Conciliar Movimientos...",
+      "updated_at": "14:01:53"
+    },
+    {
+      "step_number": 5,
+      "step_name": "Generar Reporte",
+      "status": "Sin comenzar",
+      "description": "Creando informe de conciliación",
+      "updated_at": "14:01:44"
+    },
+    {
+      "step_number": 6,
+      "step_name": "Enviar por Email",
+      "status": "Sin comenzar",
+      "description": "Enviando reporte a gerencia",
+      "updated_at": "14:01:44"
+    }
+  ]
+}
+{
+  "processName": "Proceso de Conciliación Bancaria",
+  "lastUpdated": "14:01:56",
+  "lastDatabaseUpdate": "14:01:56",
+  "steps": [
+    {
+      "step_number": 1,
+      "step_name": "Conectar al Portal Bancario",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "14:01:47"
+    },
+    {
+      "step_number": 2,
+      "step_name": "Descargar Extractos",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "14:01:50"
+    },
+    {
+      "step_number": 3,
+      "step_name": "Leer PDF",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "14:01:53"
+    },
+    {
+      "step_number": 4,
+      "step_name": "Conciliar Movimientos",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "14:01:56"
+    },
+    {
+      "step_number": 5,
+      "step_name": "Generar Reporte",
+      "status": "En proceso",
+      "description": "Ejecutando Generar Reporte...",
+      "updated_at": "14:01:56"
+    },
+    {
+      "step_number": 6,
+      "step_name": "Enviar por Email",
+      "status": "Sin comenzar",
+      "description": "Enviando reporte a gerencia",
+      "updated_at": "14:01:44"
+    }
+  ]
+}
+{
+  "processName": "Proceso de Conciliación Bancaria",
+  "lastUpdated": "14:01:56",
+  "lastDatabaseUpdate": "14:01:56",
+  "steps": [
+    {
+      "step_number": 1,
+      "step_name": "Conectar al Portal Bancario",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "14:01:47"
+    },
+    {
+      "step_number": 2,
+      "step_name": "Descargar Extractos",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "14:01:50"
+    },
+    {
+      "step_number": 3,
+      "step_name": "Leer PDF",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "14:01:53"
+    },
+    {
+      "step_number": 4,
+      "step_name": "Conciliar Movimientos",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "14:01:56"
+    },
+    {
+      "step_number": 5,
+      "step_name": "Generar Reporte",
+      "status": "En proceso",
+      "description": "Ejecutando Generar Reporte...",
+      "updated_at": "14:01:56"
+    },
+    {
+      "step_number": 6,
+      "step_name": "Enviar por Email",
+      "status": "Sin comenzar",
+      "description": "Enviando reporte a gerencia",
+      "updated_at": "14:01:44"
+    }
+  ]
+}
+{
+  "processName": "Proceso de Conciliación Bancaria",
+  "lastUpdated": "14:01:59",
+  "lastDatabaseUpdate": "14:01:59",
+  "steps": [
+    {
+      "step_number": 1,
+      "step_name": "Conectar al Portal Bancario",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "14:01:47"
+    },
+    {
+      "step_number": 2,
+      "step_name": "Descargar Extractos",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "14:01:50"
+    },
+    {
+      "step_number": 3,
+      "step_name": "Leer PDF",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "14:01:53"
+    },
+    {
+      "step_number": 4,
+      "step_name": "Conciliar Movimientos",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "14:01:56"
+    },
+    {
+      "step_number": 5,
+      "step_name": "Generar Reporte",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "14:01:59"
+    },
+    {
+      "step_number": 6,
+      "step_name": "Enviar por Email",
+      "status": "En proceso",
+      "description": "Ejecutando Enviar por Email...",
+      "updated_at": "14:01:59"
+    }
+  ]
+}
+{
+  "processName": "Proceso de Conciliación Bancaria",
+  "lastUpdated": "14:01:59",
+  "lastDatabaseUpdate": "14:01:59",
+  "steps": [
+    {
+      "step_number": 1,
+      "step_name": "Conectar al Portal Bancario",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "14:01:47"
+    },
+    {
+      "step_number": 2,
+      "step_name": "Descargar Extractos",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "14:01:50"
+    },
+    {
+      "step_number": 3,
+      "step_name": "Leer PDF",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "14:01:53"
+    },
+    {
+      "step_number": 4,
+      "step_name": "Conciliar Movimientos",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "14:01:56"
+    },
+    {
+      "step_number": 5,
+      "step_name": "Generar Reporte",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "14:01:59"
+    },
+    {
+      "step_number": 6,
+      "step_name": "Enviar por Email",
+      "status": "En proceso",
+      "description": "Ejecutando Enviar por Email...",
+      "updated_at": "14:01:59"
+    }
+  ]
+}

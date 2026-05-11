@@ -1,0 +1,420 @@
+﻿{
+  "processName": "Proceso de Validación de Facturas",
+  "lastUpdated": "11:56:47",
+  "lastDatabaseUpdate": "11:56:47",
+  "steps": [
+    {
+      "step_number": 1,
+      "step_name": "Inicio del Robot",
+      "status": "En proceso",
+      "description": "Ejecutando Inicio del Robot...",
+      "updated_at": "11:56:47"
+    },
+    {
+      "step_number": 2,
+      "step_name": "Conexión a SAP",
+      "status": "Sin comenzar",
+      "description": "Conectando al sistema SAP",
+      "updated_at": "11:56:47"
+    },
+    {
+      "step_number": 3,
+      "step_name": "Extraer Facturas",
+      "status": "Sin comenzar",
+      "description": "Descargando facturas",
+      "updated_at": "11:56:47"
+    },
+    {
+      "step_number": 4,
+      "step_name": "Validar Datos",
+      "status": "Sin comenzar",
+      "description": "Verificando datos",
+      "updated_at": "11:56:47"
+    },
+    {
+      "step_number": 5,
+      "step_name": "Enviar Email",
+      "status": "Sin comenzar",
+      "description": "Enviando reporte",
+      "updated_at": "11:56:47"
+    }
+  ]
+}
+{
+  "processName": "Proceso de Validación de Facturas",
+  "lastUpdated": "11:56:47",
+  "lastDatabaseUpdate": "11:56:47",
+  "steps": [
+    {
+      "step_number": 1,
+      "step_name": "Inicio del Robot",
+      "status": "En proceso",
+      "description": "Ejecutando Inicio del Robot...",
+      "updated_at": "11:56:47"
+    },
+    {
+      "step_number": 2,
+      "step_name": "Conexión a SAP",
+      "status": "Sin comenzar",
+      "description": "Conectando al sistema SAP",
+      "updated_at": "11:56:47"
+    },
+    {
+      "step_number": 3,
+      "step_name": "Extraer Facturas",
+      "status": "Sin comenzar",
+      "description": "Descargando facturas",
+      "updated_at": "11:56:47"
+    },
+    {
+      "step_number": 4,
+      "step_name": "Validar Datos",
+      "status": "Sin comenzar",
+      "description": "Verificando datos",
+      "updated_at": "11:56:47"
+    },
+    {
+      "step_number": 5,
+      "step_name": "Enviar Email",
+      "status": "Sin comenzar",
+      "description": "Enviando reporte",
+      "updated_at": "11:56:47"
+    }
+  ]
+}
+{
+  "processName": "Proceso de Validación de Facturas",
+  "lastUpdated": "11:56:50",
+  "lastDatabaseUpdate": "11:56:50",
+  "steps": [
+    {
+      "step_number": 1,
+      "step_name": "Inicio del Robot",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "11:56:50"
+    },
+    {
+      "step_number": 2,
+      "step_name": "Conexión a SAP",
+      "status": "En proceso",
+      "description": "Ejecutando Conexión a SAP...",
+      "updated_at": "11:56:50"
+    },
+    {
+      "step_number": 3,
+      "step_name": "Extraer Facturas",
+      "status": "Sin comenzar",
+      "description": "Descargando facturas",
+      "updated_at": "11:56:47"
+    },
+    {
+      "step_number": 4,
+      "step_name": "Validar Datos",
+      "status": "Sin comenzar",
+      "description": "Verificando datos",
+      "updated_at": "11:56:47"
+    },
+    {
+      "step_number": 5,
+      "step_name": "Enviar Email",
+      "status": "Sin comenzar",
+      "description": "Enviando reporte",
+      "updated_at": "11:56:47"
+    }
+  ]
+}
+{
+  "processName": "Proceso de Validación de Facturas",
+  "lastUpdated": "11:56:50",
+  "lastDatabaseUpdate": "11:56:50",
+  "steps": [
+    {
+      "step_number": 1,
+      "step_name": "Inicio del Robot",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "11:56:50"
+    },
+    {
+      "step_number": 2,
+      "step_name": "Conexión a SAP",
+      "status": "En proceso",
+      "description": "Ejecutando Conexión a SAP...",
+      "updated_at": "11:56:50"
+    },
+    {
+      "step_number": 3,
+      "step_name": "Extraer Facturas",
+      "status": "Sin comenzar",
+      "description": "Descargando facturas",
+      "updated_at": "11:56:47"
+    },
+    {
+      "step_number": 4,
+      "step_name": "Validar Datos",
+      "status": "Sin comenzar",
+      "description": "Verificando datos",
+      "updated_at": "11:56:47"
+    },
+    {
+      "step_number": 5,
+      "step_name": "Enviar Email",
+      "status": "Sin comenzar",
+      "description": "Enviando reporte",
+      "updated_at": "11:56:47"
+    }
+  ]
+}
+{
+  "processName": "Proceso de Validación de Facturas",
+  "lastUpdated": "11:56:53",
+  "lastDatabaseUpdate": "11:56:53",
+  "steps": [
+    {
+      "step_number": 1,
+      "step_name": "Inicio del Robot",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "11:56:50"
+    },
+    {
+      "step_number": 2,
+      "step_name": "Conexión a SAP",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "11:56:53"
+    },
+    {
+      "step_number": 3,
+      "step_name": "Extraer Facturas",
+      "status": "En proceso",
+      "description": "Ejecutando Extraer Facturas...",
+      "updated_at": "11:56:53"
+    },
+    {
+      "step_number": 4,
+      "step_name": "Validar Datos",
+      "status": "Sin comenzar",
+      "description": "Verificando datos",
+      "updated_at": "11:56:47"
+    },
+    {
+      "step_number": 5,
+      "step_name": "Enviar Email",
+      "status": "Sin comenzar",
+      "description": "Enviando reporte",
+      "updated_at": "11:56:47"
+    }
+  ]
+}
+{
+  "processName": "Proceso de Validación de Facturas",
+  "lastUpdated": "11:56:53",
+  "lastDatabaseUpdate": "11:56:53",
+  "steps": [
+    {
+      "step_number": 1,
+      "step_name": "Inicio del Robot",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "11:56:50"
+    },
+    {
+      "step_number": 2,
+      "step_name": "Conexión a SAP",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "11:56:53"
+    },
+    {
+      "step_number": 3,
+      "step_name": "Extraer Facturas",
+      "status": "En proceso",
+      "description": "Ejecutando Extraer Facturas...",
+      "updated_at": "11:56:53"
+    },
+    {
+      "step_number": 4,
+      "step_name": "Validar Datos",
+      "status": "Sin comenzar",
+      "description": "Verificando datos",
+      "updated_at": "11:56:47"
+    },
+    {
+      "step_number": 5,
+      "step_name": "Enviar Email",
+      "status": "Sin comenzar",
+      "description": "Enviando reporte",
+      "updated_at": "11:56:47"
+    }
+  ]
+}
+{
+  "processName": "Proceso de Validación de Facturas",
+  "lastUpdated": "11:56:56",
+  "lastDatabaseUpdate": "11:56:56",
+  "steps": [
+    {
+      "step_number": 1,
+      "step_name": "Inicio del Robot",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "11:56:50"
+    },
+    {
+      "step_number": 2,
+      "step_name": "Conexión a SAP",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "11:56:53"
+    },
+    {
+      "step_number": 3,
+      "step_name": "Extraer Facturas",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "11:56:56"
+    },
+    {
+      "step_number": 4,
+      "step_name": "Validar Datos",
+      "status": "En proceso",
+      "description": "Ejecutando Validar Datos...",
+      "updated_at": "11:56:56"
+    },
+    {
+      "step_number": 5,
+      "step_name": "Enviar Email",
+      "status": "Sin comenzar",
+      "description": "Enviando reporte",
+      "updated_at": "11:56:47"
+    }
+  ]
+}
+{
+  "processName": "Proceso de Validación de Facturas",
+  "lastUpdated": "11:56:56",
+  "lastDatabaseUpdate": "11:56:56",
+  "steps": [
+    {
+      "step_number": 1,
+      "step_name": "Inicio del Robot",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "11:56:50"
+    },
+    {
+      "step_number": 2,
+      "step_name": "Conexión a SAP",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "11:56:53"
+    },
+    {
+      "step_number": 3,
+      "step_name": "Extraer Facturas",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "11:56:56"
+    },
+    {
+      "step_number": 4,
+      "step_name": "Validar Datos",
+      "status": "En proceso",
+      "description": "Ejecutando Validar Datos...",
+      "updated_at": "11:56:56"
+    },
+    {
+      "step_number": 5,
+      "step_name": "Enviar Email",
+      "status": "Sin comenzar",
+      "description": "Enviando reporte",
+      "updated_at": "11:56:47"
+    }
+  ]
+}
+{
+  "processName": "Proceso de Validación de Facturas",
+  "lastUpdated": "11:56:59",
+  "lastDatabaseUpdate": "11:56:59",
+  "steps": [
+    {
+      "step_number": 1,
+      "step_name": "Inicio del Robot",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "11:56:50"
+    },
+    {
+      "step_number": 2,
+      "step_name": "Conexión a SAP",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "11:56:53"
+    },
+    {
+      "step_number": 3,
+      "step_name": "Extraer Facturas",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "11:56:56"
+    },
+    {
+      "step_number": 4,
+      "step_name": "Validar Datos",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "11:56:59"
+    },
+    {
+      "step_number": 5,
+      "step_name": "Enviar Email",
+      "status": "En proceso",
+      "description": "Ejecutando Enviar Email...",
+      "updated_at": "11:56:59"
+    }
+  ]
+}
+{
+  "processName": "Proceso de Validación de Facturas",
+  "lastUpdated": "11:56:59",
+  "lastDatabaseUpdate": "11:56:59",
+  "steps": [
+    {
+      "step_number": 1,
+      "step_name": "Inicio del Robot",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "11:56:50"
+    },
+    {
+      "step_number": 2,
+      "step_name": "Conexión a SAP",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "11:56:53"
+    },
+    {
+      "step_number": 3,
+      "step_name": "Extraer Facturas",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "11:56:56"
+    },
+    {
+      "step_number": 4,
+      "step_name": "Validar Datos",
+      "status": "Finalizado",
+      "description": "Paso completado exitosamente",
+      "updated_at": "11:56:59"
+    },
+    {
+      "step_number": 5,
+      "step_name": "Enviar Email",
+      "status": "En proceso",
+      "description": "Ejecutando Enviar Email...",
+      "updated_at": "11:56:59"
+    }
+  ]
+}
